@@ -44,7 +44,7 @@ import {
         ],
     },
     seller: {
-        label: 'For Verified Student Sellers',
+        label: 'For Student Sellers',
         steps: [
         {
             step: '01',
@@ -88,14 +88,15 @@ import {
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div className="max-w-prose">
                 <p className="text-sm font-semibold text-accent-dark">
-                Simple 4-Step Flow
+                Planned 4-Step User Journey
                 </p>
                 <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink md:text-3xl">
-                How ATHAMARU works
+                How ATHAMARU will work
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-ink-muted">
-                Clear steps for both student buyers and verified sellers, always
-                ending in a safe, direct in-person handover.
+                    Explore our planned journeys for student buyers and sellers,
+                    designed to support informed decisions and safer, direct
+                    in-person handovers.
                 </p>
             </div>
 

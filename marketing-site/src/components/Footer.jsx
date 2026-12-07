@@ -76,11 +76,11 @@ const QUICK_LINKS = [
                 <ul className="mt-3 space-y-1 text-sm text-surface/90">
                 <li>
                     <a
-                    href="mailto:hello@athamaru.com"
+                    href="mailto:athamaru.official@gmail.com"
                     className="inline-flex min-h-[20px] items-center gap-2 transition-colors hover:text-surface-alt focus-visible:outline-surface"
                     >
                     <Mail className="h-5 w-5 shrink-0" aria-hidden="true" />
-                    hello@athamaru.com
+                    athamaru.official@gmail.com
                     </a>
                 </li>
                 <li>
@@ -97,7 +97,7 @@ const QUICK_LINKS = [
                 {/* Social Icons (Instagram + TikTok) Right-Aligned with 44x44px Targets */}
                 <div className="mt-4 flex items-center gap-3 md:justify-end">
                 <a
-                    href="https://www.instagram.com"
+                    href="https://www.instagram.com/athamaru"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Follow ATHAMARU on Instagram"
@@ -106,7 +106,7 @@ const QUICK_LINKS = [
                     <Instagram className="h-5 w-5" aria-hidden="true" />
                 </a>
                 <a
-                    href="https://www.tiktok.com"
+                    href="https://www.tiktok.com/@athamaru.lk"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Follow ATHAMARU on TikTok"

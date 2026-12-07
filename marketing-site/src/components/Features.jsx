@@ -57,32 +57,32 @@ import {
     },
     ];
 
-    const SHOWCASE_SCREENS = [
+const SHOWCASE_SCREENS = [
     {
         image: '/images/feature-auth.png',
-        alt: 'ATHAMARU student sign-in and account registration interface in Petrol Teal and Warm Ivory',
-        tag: 'Accounts & Verification',
-        title: 'Clean Student Onboarding & Verified Identity',
+        alt: 'ATHAMARU prototype showing successful seller identity verification',
+        tag: 'Seller Verification',
+        title: 'One-Time Seller Identity Verification',
         caption:
-        'Seamless login and account creation designed for Sri Lankan university students, paired with one-time manual seller verification.',
+            'The planned verification process allows sellers to complete an identity check and receive a Verified seller badge.',
     },
     {
         image: '/images/feature-condition.png',
-        alt: 'ATHAMARU guided item listing workflow displaying seller-reported condition score and wear details',
-        tag: 'Seller-reported Condition',
-        title: 'Guided Listing & Seller-Reported Condition Score',
+        alt: 'ATHAMARU prototype showing a condition score and suggested LKR price range',
+        tag: 'Condition & Pricing',
+        title: 'Condition Report & LKR Price Estimate',
         caption:
-        'Captures age, wear, defects, accessories, and proof of purchase upfront so buyers know what to expect before messaging.',
+            'A preview of our planned seller-reported condition scoring and rule-based price estimation features.',
     },
     {
         image: '/images/feature-pricing.png',
-        alt: 'ATHAMARU marketplace view illustrating rule-based LKR price estimate and category filters',
-        tag: 'LKR Price Estimate',
-        title: 'Rule-Based LKR Price Range & Smart Filters',
+        alt: 'ATHAMARU prototype showing a successful item listing confirmation',
+        tag: 'Listing Confirmation',
+        title: 'Publish Your Marketplace Listing',
         caption:
-        'Clear LKR price estimates calculated from reference prices, age, and condition—helping both sides agree on a fair deal faster.',
+            'A preview of the confirmation screen sellers will see after successfully publishing an item listing.',
     },
-    ];
+];
 
     export default function Features() {
     return (
@@ -94,15 +94,16 @@ import {
             {/* Section Heading */}
             <div className="max-w-prose">
             <p className="text-sm font-semibold text-accent-dark">
-                Phase 1 Prototype Capabilities
+                Planned Phase 1 Features
             </p>
             <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink md:text-3xl">
-                Built for clarity at every step of the trade
+                Designed for clarity at every step of the trade
             </h2>
             <p className="mt-3 text-base leading-relaxed text-ink-muted">
-                Every feature in our Phase 1 web marketplace targets the real trust
-                gaps students face when buying and selling second-hand items in Sri
-                Lanka.
+                Our planned Phase 1 features address the trust gaps students
+                face when buying and selling second-hand items in Sri Lanka.
+                The features below represent our proposed marketplace design,
+                which is currently under development.
             </p>
             </div>
 
@@ -159,14 +160,16 @@ import {
                 <strong className="font-semibold text-primary">
                 Transparency Commitment:
                 </strong>{' '}
-                Condition scores are <strong>Seller-reported</strong> summaries
-                generated from the guided listing form, and suggested LKR price
-                ranges are <strong>Estimate</strong> values—not guaranteed
-                valuations. The <strong>Verified seller</strong> badge confirms
-                seller identity only (using dummy verification data in this academic
-                prototype) and is not a physical inspection or authenticity
-                certificate. Always inspect items in person before completing
-                payment.
+                In our planned marketplace, condition scores will be
+                <strong> Seller-reported</strong> summaries generated from
+                the guided listing form. Suggested LKR price ranges are
+                <strong> Estimates</strong>, not guaranteed valuations.
+                The <strong>Verified seller</strong> badge will indicate
+                that a seller has completed an identity check, not that
+                an item has been inspected or certified as authentic.
+                Our academic prototype uses dummy identity data only.
+                Buyers should always inspect items in person before
+                completing payment.
             </p>
             </div>
 
@@ -178,11 +181,12 @@ import {
                     Prototype UI Showcase
                 </h3>
                 <p className="mt-1 text-base text-ink-muted">
-                    Screens from our active ATHAMARU web application prototype.
+                    Screens from our high-fidelity ATHAMARU Figma prototype,
+                    showcasing the planned marketplace experience.
                 </p>
                 </div>
                 <span className="inline-flex w-fit rounded-full bg-surface-alt px-3.5 py-1 text-xs font-medium text-primary">
-                Web App • Mobile &amp; Desktop Responsive
+                High-Fidelity Prototype • Web App Design
                 </span>
             </div>
 

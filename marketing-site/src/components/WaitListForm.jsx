@@ -1,9 +1,8 @@
 import { useState } from 'react';
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
-// Replace with your Formspree form ID (e.g., 'xkgbwqrz') before live deployment.
-// While set to 'YOUR_FORMSPREE_ID', the form runs in local validation + confirmation mode for viva demos.
-const YOUR_FORMSPREE_ID = 'YOUR_FORMSPREE_ID';
+// Formspree endpoint for ATHAMARU waitlist submissions
+const FORMSPREE_ID = 'xvkroeaw';
 
 const INITIAL_FORM = {
     name: '',
@@ -29,7 +28,7 @@ const INITIAL_FORM = {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!formData.email.trim() || !emailRegex.test(formData.email.trim())) {
             newErrors.email =
-                'Enter a valid university email address, such as name@iit.ac.lk.';
+                'Enter a valid Email address, such as name@example.com.';
             }
 
             if (!['Buyer', 'Seller', 'Both'].includes(formData.role)) {
@@ -71,19 +70,8 @@ const INITIAL_FORM = {
             setStatus('submitting');
             setStatusMessage('');
 
-            // Graceful local confirmation mode for viva demonstrations
-            if (YOUR_FORMSPREE_ID === 'YOUR_FORMSPREE_ID') {
-            await new Promise((resolve) => setTimeout(resolve, 500));
-            setStatus('success');
-            setStatusMessage(
-                `Thanks, ${formData.name.trim()}! You are on the ATHAMARU early access waitlist as a ${formData.role.toLowerCase()} (local demo confirmation).`
-            );
-            setFormData(INITIAL_FORM);
-            return;
-            }
-
             try {
-            const response = await fetch(`https://formspree.io/f/${YOUR_FORMSPREE_ID}`, {
+                const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
                 method: 'POST',
                 headers: {
                 'Content-Type': 'application/json',
@@ -110,7 +98,7 @@ const INITIAL_FORM = {
             } catch {
             setStatus('error');
             setStatusMessage(
-                'We could not submit the form right now. Try again or email hello@athamaru.com.'
+                'We could not submit the form right now. Try again or email athamaru.official@gmail.com.'
             );
             }
         };
@@ -219,13 +207,13 @@ const INITIAL_FORM = {
                         )}
                         </div>
 
-                        {/* University Email */}
+                        {/* Email address */}
                         <div>
                         <label
                             htmlFor="waitlist-email"
                             className="block text-sm font-semibold text-ink"
                         >
-                            University email (required)
+                            Email address (required)
                         </label>
                         <input
                             id="waitlist-email"
@@ -235,7 +223,7 @@ const INITIAL_FORM = {
                             required
                             value={formData.email}
                             onChange={handleChange}
-                            placeholder="e.g., name@iit.ac.lk"
+                            placeholder="e.g., name@example.com"
                             aria-invalid={Boolean(errors.email)}
                             aria-describedby={
                             errors.email ? 'email-error' : 'email-help'
@@ -326,21 +314,20 @@ const INITIAL_FORM = {
                             }
                             className="mt-0.5 h-5 w-5 shrink-0 rounded border border-line-input accent-primary"
                             />
-                            <label
-                            htmlFor="waitlist-privacy"
-                            className="text-sm leading-relaxed text-ink-muted"
-                            >
-                            I agree to the{' '}
-                            <button
-                                type="button"
-                                onClick={onOpenPrivacy}
-                                className="font-semibold text-accent-dark underline underline-offset-2 hover:text-primary"
-                            >
-                                Privacy Notice
-                            </button>{' '}
-                            and consent to my contact details being used for ATHAMARU
-                            waitlist updates and academic prototype feedback (required).
-                            </label>
+                            <div className="text-sm leading-relaxed text-ink-muted">
+                                <label htmlFor="waitlist-privacy">
+                                    I consent to my contact details being used for
+                                    ATHAMARU waitlist updates and academic prototype
+                                    feedback (required).
+                                </label>{' '}
+                                <button
+                                    type="button"
+                                    onClick={onOpenPrivacy}
+                                    className="font-semibold text-accent-dark underline underline-offset-2 hover:text-primary"
+                                >
+                                    Read Privacy Notice
+                                </button>
+                            </div>
                         </div>
                         {errors.privacyAccepted && (
                             <p

@@ -58,9 +58,10 @@ export default function PrivacyModal({ isOpen, onClose }) {
                 <strong className="font-semibold text-ink">
                 1. What we collect:
                 </strong>{' '}
-                When you submit the ATHAMARU early access waitlist form, we collect
-                only your name, university email address, preferred role (Buyer,
-                Seller, or Both), and any optional message you choose to share.
+                When you submit the ATHAMARU early access waitlist form, we collect your name,
+                email address, preferred role (Buyer, Seller, or Both), privacy consent confirmation,
+                and any optional message you choose to share. Please do not include sensitive personal
+                information, passwords, NIC numbers, or financial details in your message.
             </p>
             <p>
                 <strong className="font-semibold text-ink">
@@ -82,21 +83,24 @@ export default function PrivacyModal({ isOpen, onClose }) {
                 <strong className="font-semibold text-ink">
                 4. Storage and third parties:
                 </strong>{' '}
-                When deployed with Formspree, form submissions are transmitted
-                securely over HTTPS to Formspree for team review. We never sell or
-                share your email with third-party advertisers.
+                When you submit the waitlist form, your information is transmitted over HTTPS to
+                Formspree and stored in its submission dashboard. Email notifications are sent to
+                the official ATHAMARU project inbox for team review. Your information is used only
+                for the stated project purposes and is not sold to advertisers.
             </p>
             <p>
                 <strong className="font-semibold text-ink">
-                5. Deletion requests:
+                    5. Data retention and deletion:
                 </strong>{' '}
-                You may request removal of your waitlist entry at any time by
-                emailing{' '}
+                We retain waitlist information only for as long as
+                necessary for the stated academic project purposes.
+                You may withdraw your consent or request deletion
+                of your waitlist information at any time by emailing{' '}
                 <a
-                href="mailto:hello@athamaru.com"
+                href="mailto:athamaru.official@gmail.com"
                 className="font-semibold text-accent-dark underline underline-offset-2 hover:text-primary"
                 >
-                hello@athamaru.com
+                athamaru.official@gmail.com
                 </a>
                 .
             </p>

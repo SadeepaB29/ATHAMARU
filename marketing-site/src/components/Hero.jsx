@@ -42,10 +42,11 @@ export default function Hero() {
                 </h1>
 
                 <p className="mt-4 max-w-prose text-base leading-relaxed text-surface/90 sm:text-lg">
-                ATHAMARU is a trust-centric second-hand web marketplace built for
-                Sri Lankan university students. Buy and sell textbooks, laptops,
-                furniture, and bicycles with seller-reported condition scores,
-                rule-based LKR price estimates, and verified student sellers.
+                    ATHAMARU is a trust-centric second-hand web marketplace being
+                    developed for Sri Lankan university students. Our planned platform
+                    will help students buy and sell textbooks, laptops, furniture,
+                    and bicycles with seller-reported condition scores, rule-based
+                    LKR price estimates, and seller identity verification.
                 </p>
 
                 {/* Primary & Secondary CTAs (44px min touch targets) */}
@@ -86,7 +87,7 @@ export default function Hero() {
                     className="h-5 w-5 shrink-0 text-accent"
                     aria-hidden="true"
                     />
-                    <span>Verified student trust</span>
+                    <span>Seller identity checks</span>
                 </div>
                 </div>
             </div>
@@ -107,7 +108,7 @@ export default function Hero() {
                     <div className="flex justify-center">
                     <div className="inline-flex items-center gap-1.5 rounded-full border border-surface/20 bg-primary-dark/60 px-3.5 py-1 text-xs font-medium text-surface backdrop-blur-sm">
                         <Lock className="h-3 w-3 shrink-0 text-surface-alt" aria-hidden="true" />
-                        <span>athamaru.lk</span>
+                        <span className="whitespace-nowrap">ATHAMARU Prototype</span>
                     </div>
                     </div>
 

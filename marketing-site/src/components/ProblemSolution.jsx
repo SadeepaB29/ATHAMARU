@@ -4,47 +4,49 @@ const PROBLEMS = [
     {
         title: 'Inconsistent & Missing Item Details',
         detail:
-        'Generic classifieds like ikman or Facebook Marketplace rarely show item age, actual wear, defects, included accessories, or repair history.',
+            'Second-hand listings can lack important information such as item age, wear, defects, included accessories, and repair history.',
     },
     {
         title: 'Guesswork Over Fair Second-Hand Prices',
         detail:
-        'Students are left guessing whether an asking price is fair or inflated, leading to awkward haggling and abandoned chats.',
+            'Students may struggle to decide whether an asking price is fair, leading to difficult negotiations and abandoned purchases.',
     },
     {
         title: 'Low Peer-to-Peer Trust',
         detail:
-        'Anonymous accounts and unverified profiles make it risky to buy laptops, textbooks, or bikes from strangers online.',
+            'Limited information about sellers can make students feel uncertain when buying second-hand items from unfamiliar people.',
     },
     {
-        title: 'No Structured Dispute Support',
+        title: 'Limited Structured Dispute Support',
         detail:
-        'If an item fails to match its listing during handover, generic platforms leave buyers and sellers with no clear reporting or moderation path.',
+            'When an item does not match its listing, students may find it difficult to resolve disagreements through a clear and structured process.',
     },
-    ];
+];
 
-    const SOLUTIONS = [
+
+
+const SOLUTIONS = [
     {
         title: 'Guided Condition & Wear Disclosures',
         detail:
-        'Every listing captures age, usage, defects, accessories, proof of purchase, and photos to produce a clear seller-reported condition score.',
+            'Our planned guided listing form will capture age, usage, defects, accessories, proof of purchase, and photos to generate a seller-reported condition score.',
     },
     {
         title: 'Rule-Based Suggested LKR Price Range',
         detail:
-        'Reference prices, age, and condition generate a transparent price estimate. Sellers set the final price and explain if it falls outside the range.',
+            'Our planned pricing engine will use reference prices, age, and condition to suggest a transparent price range while allowing sellers to set the final price.',
     },
     {
         title: 'One-Time Verified Seller Badge',
         detail:
-        'Manual seller identity checks add accountability so student buyers know who they are dealing with before arranging a meetup.',
+            'Planned manual seller identity checks will support greater accountability and help students make more informed trading decisions.',
     },
     {
         title: 'In-App Messaging, Handovers & Moderation',
         detail:
-        'Chat inside ATHAMARU, follow a clear in-person handover flow, and rely on moderator dispute reviews, proportionate penalties, and appeals.',
+            'Our proposed platform will support in-app messaging, structured in-person handovers, moderator dispute reviews, proportionate penalties, and appeals.',
     },
-    ];
+];
 
     export default function ProblemSolution() {
     return (
@@ -58,8 +60,9 @@ const PROBLEMS = [
                 Generic classifieds weren’t built for student trust
             </h2>
             <p className="mt-3 text-base leading-relaxed text-ink-muted">
-                Buying second-hand on campus shouldn’t feel like a gamble. Here is
-                how ATHAMARU replaces vague listings with structured transparency.
+                Buying second-hand on campus shouldn’t feel like a gamble.
+                ATHAMARU aims to address these challenges through structured
+                transparency and greater seller accountability.
             </p>
             </div>
 
@@ -108,7 +111,7 @@ const PROBLEMS = [
                 </div>
                 <div>
                     <h3 className="text-xl font-semibold text-surface md:text-2xl">
-                    The ATHAMARU Solution
+                    The Proposed ATHAMARU Solution
                     </h3>
                     <p className="text-sm text-surface-alt">
                     Structured transparency for Sri Lankan university students
