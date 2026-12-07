@@ -97,7 +97,7 @@ const QUICK_LINKS = [
                 {/* Social Icons (Instagram + TikTok) Right-Aligned with 44x44px Targets */}
                 <div className="mt-4 flex items-center gap-3 md:justify-end">
                 <a
-                    href="https://www.instagram.com/athamaru"
+                    href="https://www.instagram.com/athamaru.lk?fqnt=MTl3dGNkMzN5dHVrNw%3D%3D&utm_source=qr"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Follow ATHAMARU on Instagram"
