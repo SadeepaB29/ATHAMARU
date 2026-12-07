@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import Navbar from './components/Navbar.jsx';
+import Navbar from './components/NavBar.jsx';
 import Hero from './components/Hero.jsx';
 import ProblemSolution from './components/ProblemSolution.jsx';
 import Features from './components/Features.jsx';
 import HowItWorks from './components/HowItWorks.jsx';
 import Team from './components/Team.jsx';
-import WaitlistForm from './components/WaitlistForm.jsx';
+import WaitlistForm from './components/WaitListForm.jsx';
 import FAQ from './components/FAQ.jsx';
 import Footer from './components/Footer.jsx';
 import PrivacyModal from './components/PrivacyModal.jsx';
